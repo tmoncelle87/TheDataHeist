@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: dd89cda84c5a9934f988e90f80e0a18e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8801291569223998039
+    second: Neon Cyberpunk Press Any Key Logo_0
+  - first:
+      213: 7769055425206945802
+    second: Neon Cyberpunk Press Any Key Logo_1
+  - first:
+      213: 2110525140914925405
+    second: Neon Cyberpunk Press Any Key Logo_2
+  - first:
+      213: 4621463864048656327
+    second: Neon Cyberpunk Press Any Key Logo_3
+  - first:
+      213: -5729929269240707990
+    second: Neon Cyberpunk Press Any Key Logo_4
+  - first:
+      213: -8655735540295601841
+    second: Neon Cyberpunk Press Any Key Logo_5
+  - first:
+      213: 8764910259542931093
+    second: Neon Cyberpunk Press Any Key Logo_6
+  - first:
+      213: -3648873395105313088
+    second: Neon Cyberpunk Press Any Key Logo_7
+  - first:
+      213: -4978186031364851340
+    second: Neon Cyberpunk Press Any Key Logo_8
+  - first:
+      213: 5302498107972838093
+    second: Neon Cyberpunk Press Any Key Logo_9
+  - first:
+      213: -1669193986594057277
+    second: Neon Cyberpunk Press Any Key Logo_10
+  - first:
+      213: -4329065398733549226
+    second: Neon Cyberpunk Press Any Key Logo_11
+  - first:
+      213: 7104238048728692250
+    second: Neon Cyberpunk Press Any Key Logo_12
+  - first:
+      213: -6855675098971423350
+    second: Neon Cyberpunk Press Any Key Logo_13
+  - first:
+      213: 5076594055746068045
+    second: Neon Cyberpunk Press Any Key Logo_14
+  - first:
+      213: 4704254107701398630
+    second: Neon Cyberpunk Press Any Key Logo_15
+  - first:
+      213: 7986135701422031974
+    second: Neon Cyberpunk Press Any Key Logo_16
+  - first:
+      213: 3471691834431685515
+    second: Neon Cyberpunk Press Any Key Logo_17
+  - first:
+      213: -5870527610694718302
+    second: Neon Cyberpunk Press Any Key Logo_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 2141
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a9c3c0d08742a70800000000000000
+      internalID: 8801291569223998039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_1
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 626
+        width: 74
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0808cb3fba31db60800000000000000
+      internalID: 7769055425206945802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_2
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 691
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fe3c10f671a4d10800000000000000
+      internalID: 2110525140914925405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_3
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 677
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf9ce616ecb22040800000000000000
+      internalID: 4621463864048656327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_4
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 661
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a644bc620b33b70b0800000000000000
+      internalID: -5729929269240707990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_5
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 648
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41f4fad266a0e780800000000000000
+      internalID: -8655735540295601841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_6
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 635
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596bb3c417733a970800000000000000
+      internalID: 8764910259542931093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_7
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 622
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cecf5ecaf89c5dc0800000000000000
+      internalID: -3648873395105313088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_8
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 628
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479bfa61e2ee9eab0800000000000000
+      internalID: -4978186031364851340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_9
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 622
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2e6e37fe1469940800000000000000
+      internalID: 5302498107972838093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_10
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 597
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3d7d7b9e4d5d8e0800000000000000
+      internalID: -1669193986594057277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_11
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6515d0bc4f11ce3c0800000000000000
+      internalID: -4329065398733549226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_12
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 74
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16b94e8dd2579260800000000000000
+      internalID: 7104238048728692250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_13
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 63
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d315602dfbbd0a0800000000000000
+      internalID: -6855675098971423350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_14
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 55
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e9a91956fa37640800000000000000
+      internalID: 5076594055746068045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_15
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 34
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cc6becf2ed84140800000000000000
+      internalID: 4704254107701398630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_16
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 30
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664435bab1474de60800000000000000
+      internalID: 7986135701422031974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_17
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 39
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83cce0645ded2030800000000000000
+      internalID: 3471691834431685515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Cyberpunk Press Any Key Logo_18
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac2b60dd32b78ea0800000000000000
+      internalID: -5870527610694718302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon Cyberpunk Press Any Key Logo_0: 8801291569223998039
+      Neon Cyberpunk Press Any Key Logo_1: 7769055425206945802
+      Neon Cyberpunk Press Any Key Logo_10: -1669193986594057277
+      Neon Cyberpunk Press Any Key Logo_11: -4329065398733549226
+      Neon Cyberpunk Press Any Key Logo_12: 7104238048728692250
+      Neon Cyberpunk Press Any Key Logo_13: -6855675098971423350
+      Neon Cyberpunk Press Any Key Logo_14: 5076594055746068045
+      Neon Cyberpunk Press Any Key Logo_15: 4704254107701398630
+      Neon Cyberpunk Press Any Key Logo_16: 7986135701422031974
+      Neon Cyberpunk Press Any Key Logo_17: 3471691834431685515
+      Neon Cyberpunk Press Any Key Logo_18: -5870527610694718302
+      Neon Cyberpunk Press Any Key Logo_2: 2110525140914925405
+      Neon Cyberpunk Press Any Key Logo_3: 4621463864048656327
+      Neon Cyberpunk Press Any Key Logo_4: -5729929269240707990
+      Neon Cyberpunk Press Any Key Logo_5: -8655735540295601841
+      Neon Cyberpunk Press Any Key Logo_6: 8764910259542931093
+      Neon Cyberpunk Press Any Key Logo_7: -3648873395105313088
+      Neon Cyberpunk Press Any Key Logo_8: -4978186031364851340
+      Neon Cyberpunk Press Any Key Logo_9: 5302498107972838093
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

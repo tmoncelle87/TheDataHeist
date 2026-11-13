@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 2e065e26bd9657e43a6b8ba8a5339115
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4222431735853039895
+    second: Neon Rooftop HVAC Obstacle Sprite_0
+  - first:
+      213: 7374712271304228905
+    second: Neon Rooftop HVAC Obstacle Sprite_1
+  - first:
+      213: 2175710131368197526
+    second: Neon Rooftop HVAC Obstacle Sprite_2
+  - first:
+      213: -5991036733966783150
+    second: Neon Rooftop HVAC Obstacle Sprite_3
+  - first:
+      213: 4204866702555955501
+    second: Neon Rooftop HVAC Obstacle Sprite_4
+  - first:
+      213: -7186338737341804104
+    second: Neon Rooftop HVAC Obstacle Sprite_5
+  - first:
+      213: 2957075396269122578
+    second: Neon Rooftop HVAC Obstacle Sprite_6
+  - first:
+      213: -3817606720492677235
+    second: Neon Rooftop HVAC Obstacle Sprite_7
+  - first:
+      213: -5300708124036150608
+    second: Neon Rooftop HVAC Obstacle Sprite_8
+  - first:
+      213: -5388557915302685876
+    second: Neon Rooftop HVAC Obstacle Sprite_9
+  - first:
+      213: -6736814717153298522
+    second: Neon Rooftop HVAC Obstacle Sprite_10
+  - first:
+      213: 7643118149585274277
+    second: Neon Rooftop HVAC Obstacle Sprite_11
+  - first:
+      213: -8707190180290013134
+    second: Neon Rooftop HVAC Obstacle Sprite_12
+  - first:
+      213: 7941493552848405429
+    second: Neon Rooftop HVAC Obstacle Sprite_13
+  - first:
+      213: 8575180536056175935
+    second: Neon Rooftop HVAC Obstacle Sprite_14
+  - first:
+      213: -1346786482367927579
+    second: Neon Rooftop HVAC Obstacle Sprite_15
+  - first:
+      213: 6312276645842548106
+    second: Neon Rooftop HVAC Obstacle Sprite_16
+  - first:
+      213: 4174321548406616439
+    second: Neon Rooftop HVAC Obstacle Sprite_17
+  - first:
+      213: 2671496419576738195
+    second: Neon Rooftop HVAC Obstacle Sprite_18
+  - first:
+      213: -6255572986251492926
+    second: Neon Rooftop HVAC Obstacle Sprite_19
+  - first:
+      213: -534833004943577654
+    second: Neon Rooftop HVAC Obstacle Sprite_20
+  - first:
+      213: -2464117156524807268
+    second: Neon Rooftop HVAC Obstacle Sprite_21
+  - first:
+      213: -548332011048010313
+    second: Neon Rooftop HVAC Obstacle Sprite_22
+  - first:
+      213: 1436109276413693484
+    second: Neon Rooftop HVAC Obstacle Sprite_23
+  - first:
+      213: 5753038837798924655
+    second: Neon Rooftop HVAC Obstacle Sprite_24
+  - first:
+      213: 2999982484900953788
+    second: Neon Rooftop HVAC Obstacle Sprite_25
+  - first:
+      213: 9197277029157908781
+    second: Neon Rooftop HVAC Obstacle Sprite_26
+  - first:
+      213: -1032975052008179485
+    second: Neon Rooftop HVAC Obstacle Sprite_27
+  - first:
+      213: -7314864182327889547
+    second: Neon Rooftop HVAC Obstacle Sprite_28
+  - first:
+      213: 989531301313924025
+    second: Neon Rooftop HVAC Obstacle Sprite_29
+  - first:
+      213: -7583106608051780826
+    second: Neon Rooftop HVAC Obstacle Sprite_30
+  - first:
+      213: -2480472704969463379
+    second: Neon Rooftop HVAC Obstacle Sprite_31
+  - first:
+      213: -6629543926438412459
+    second: Neon Rooftop HVAC Obstacle Sprite_32
+  - first:
+      213: 2276242463612467212
+    second: Neon Rooftop HVAC Obstacle Sprite_33
+  - first:
+      213: -2334950754733438549
+    second: Neon Rooftop HVAC Obstacle Sprite_34
+  - first:
+      213: -6422659885809755215
+    second: Neon Rooftop HVAC Obstacle Sprite_35
+  - first:
+      213: -3229683173556459762
+    second: Neon Rooftop HVAC Obstacle Sprite_36
+  - first:
+      213: 237156428110871825
+    second: Neon Rooftop HVAC Obstacle Sprite_37
+  - first:
+      213: -3109467707621468155
+    second: Neon Rooftop HVAC Obstacle Sprite_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1523
+        height: 1008
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7114bd7da47199a30800000000000000
+      internalID: 4222431735853039895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 982
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9208dc3ecbd385660800000000000000
+      internalID: 7374712271304228905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 961
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d7b6a46dca13e10800000000000000
+      internalID: 2175710131368197526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 978
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25de79315df8bdca0800000000000000
+      internalID: -5991036733966783150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 923
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2147b5dcffaa5a30800000000000000
+      internalID: 4204866702555955501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 897
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1dc154efef44c90800000000000000
+      internalID: -7186338737341804104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 895
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2142ba8d764a90920800000000000000
+      internalID: 2957075396269122578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 897
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87d3ec0ae2250bc0800000000000000
+      internalID: -3817606720492677235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 887
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba4cc8ab0a1076b0800000000000000
+      internalID: -5300708124036150608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 53
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4393c6302ff735b0800000000000000
+      internalID: -5388557915302685876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 45
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7347a35b60282a0800000000000000
+      internalID: -6736814717153298522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 67
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a50f5a467fc11a60800000000000000
+      internalID: 7643118149585274277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 33
+        width: 65
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2385b08e9a8d92780800000000000000
+      internalID: -8707190180290013134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_13
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3859b7f4ad53e60800000000000000
+      internalID: 7941493552848405429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_14
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 33
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dd878a349210770800000000000000
+      internalID: 8575180536056175935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_15
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 33
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea692274d04f4de0800000000000000
+      internalID: -1346786482367927579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_16
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 53
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85707f5a26b99750800000000000000
+      internalID: 6312276645842548106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_17
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 61
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771f80fe45b2ee930800000000000000
+      internalID: 4174321548406616439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_18
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 15
+        width: 91
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3917993e6df031520800000000000000
+      internalID: 2671496419576738195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_19
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 62
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c143ff238dbf29a0800000000000000
+      internalID: -6255572986251492926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_20
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 41
+        width: 59
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdee263734e398f0800000000000000
+      internalID: -534833004943577654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 61
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ba4686082bdcdd0800000000000000
+      internalID: -2464117156524807268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_22
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 37
+        width: 71
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdf18ee0fee368f0800000000000000
+      internalID: -548332011048010313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_23
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 19
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e084f27c51ee310800000000000000
+      internalID: 1436109276413693484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_24
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 51
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61f7029756e6df40800000000000000
+      internalID: 5753038837798924655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_25
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 51
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe3ae8ec2412a920800000000000000
+      internalID: 2999982484900953788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_26
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 50
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2131df8aba43af70800000000000000
+      internalID: 9197277029157908781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_27
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 49
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e83633c9a22aa1f0800000000000000
+      internalID: -1032975052008179485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_28
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 41
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5713e1038c16c7a90800000000000000
+      internalID: -7314864182327889547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_29
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 45
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb42fcc9758bbd00800000000000000
+      internalID: 989531301313924025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_30
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 33
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623082d87b463c690800000000000000
+      internalID: -7583106608051780826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_31
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 49
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da92e398737939dd0800000000000000
+      internalID: -2480472704969463379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_32
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 47
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f3ac97ce02ff3a0800000000000000
+      internalID: -6629543926438412459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_33
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 49
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08f74ae576d69f10800000000000000
+      internalID: 2276242463612467212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_34
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 37
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba94510e8a6989fd0800000000000000
+      internalID: -2334950754733438549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_35
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 31
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb9821dcd02ed6a0800000000000000
+      internalID: -6422659885809755215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_36
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 31
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e076c17e34cdd23d0800000000000000
+      internalID: -3229683173556459762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_37
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 15
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dbfbdc38c8a4300800000000000000
+      internalID: 237156428110871825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Rooftop HVAC Obstacle Sprite_38
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 0
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5089ca63893f8d4d0800000000000000
+      internalID: -3109467707621468155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon Rooftop HVAC Obstacle Sprite_0: 4222431735853039895
+      Neon Rooftop HVAC Obstacle Sprite_1: 7374712271304228905
+      Neon Rooftop HVAC Obstacle Sprite_10: -6736814717153298522
+      Neon Rooftop HVAC Obstacle Sprite_11: 7643118149585274277
+      Neon Rooftop HVAC Obstacle Sprite_12: -8707190180290013134
+      Neon Rooftop HVAC Obstacle Sprite_13: 7941493552848405429
+      Neon Rooftop HVAC Obstacle Sprite_14: 8575180536056175935
+      Neon Rooftop HVAC Obstacle Sprite_15: -1346786482367927579
+      Neon Rooftop HVAC Obstacle Sprite_16: 6312276645842548106
+      Neon Rooftop HVAC Obstacle Sprite_17: 4174321548406616439
+      Neon Rooftop HVAC Obstacle Sprite_18: 2671496419576738195
+      Neon Rooftop HVAC Obstacle Sprite_19: -6255572986251492926
+      Neon Rooftop HVAC Obstacle Sprite_2: 2175710131368197526
+      Neon Rooftop HVAC Obstacle Sprite_20: -534833004943577654
+      Neon Rooftop HVAC Obstacle Sprite_21: -2464117156524807268
+      Neon Rooftop HVAC Obstacle Sprite_22: -548332011048010313
+      Neon Rooftop HVAC Obstacle Sprite_23: 1436109276413693484
+      Neon Rooftop HVAC Obstacle Sprite_24: 5753038837798924655
+      Neon Rooftop HVAC Obstacle Sprite_25: 2999982484900953788
+      Neon Rooftop HVAC Obstacle Sprite_26: 9197277029157908781
+      Neon Rooftop HVAC Obstacle Sprite_27: -1032975052008179485
+      Neon Rooftop HVAC Obstacle Sprite_28: -7314864182327889547
+      Neon Rooftop HVAC Obstacle Sprite_29: 989531301313924025
+      Neon Rooftop HVAC Obstacle Sprite_3: -5991036733966783150
+      Neon Rooftop HVAC Obstacle Sprite_30: -7583106608051780826
+      Neon Rooftop HVAC Obstacle Sprite_31: -2480472704969463379
+      Neon Rooftop HVAC Obstacle Sprite_32: -6629543926438412459
+      Neon Rooftop HVAC Obstacle Sprite_33: 2276242463612467212
+      Neon Rooftop HVAC Obstacle Sprite_34: -2334950754733438549
+      Neon Rooftop HVAC Obstacle Sprite_35: -6422659885809755215
+      Neon Rooftop HVAC Obstacle Sprite_36: -3229683173556459762
+      Neon Rooftop HVAC Obstacle Sprite_37: 237156428110871825
+      Neon Rooftop HVAC Obstacle Sprite_38: -3109467707621468155
+      Neon Rooftop HVAC Obstacle Sprite_4: 4204866702555955501
+      Neon Rooftop HVAC Obstacle Sprite_5: -7186338737341804104
+      Neon Rooftop HVAC Obstacle Sprite_6: 2957075396269122578
+      Neon Rooftop HVAC Obstacle Sprite_7: -3817606720492677235
+      Neon Rooftop HVAC Obstacle Sprite_8: -5300708124036150608
+      Neon Rooftop HVAC Obstacle Sprite_9: -5388557915302685876
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
