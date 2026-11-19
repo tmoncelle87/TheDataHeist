@@ -319,6 +319,13 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public static int GetTotalScore()
+    {
+        //Gets the player's saved total score
+        return PlayerPrefs.GetInt(TOTAL_SCORE_KEY, 0);
+    }
+
+
     private bool IsKeyPressed(KeyCode keycode)
     {
         //Checks for supported mouse button inputs.

@@ -30,7 +30,7 @@ public static class LevelTracker
         }
     }
 
-    // Checks if a specific level has been completed
+    //Checks if a specific level has been completed by the player
     public static bool IsLevelCompleted(int levelNumber)
     {
         return PlayerPrefs.GetInt(
@@ -39,11 +39,11 @@ public static class LevelTracker
 
     public static void CompleteCurrentLevel()
     {
-        // Marks the current level as completed
+        //Marrks the current level as completed
         PlayerPrefs.SetInt(
             COMPLETED_LEVEL_KEY + CurrentLevel, 1);
 
-        // Unlocks the next level if necessary
+        //Unlocks the next level if it is not already unlocked
         int nextLevel = CurrentLevel + 1;
 
         if (nextLevel > HighestUnlockedLevel)

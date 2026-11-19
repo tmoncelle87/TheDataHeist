@@ -84,7 +84,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6068444732119792533, guid: fc611fb8c990ec9488b173a43e97a739, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -204,6 +204,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 635e32b7ba427af44ac5eee49a3a28e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStateMachine
+  levelManager: {fileID: 0}
   characterData: {fileID: 11400000, guid: 188840b9754f7e64ca9e5f308d0cd5b3, type: 2}
   spriteRenderer: {fileID: 4742151719029889042}
   animator: {fileID: 7892742974729486501}

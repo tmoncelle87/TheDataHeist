@@ -3,6 +3,7 @@ using TMPro;
 
 public class PlayerSpawner : MonoBehaviour
 {
+    public PlayerController spawnedPlayerController;
     public Transform spawnPoint;
     public LevelManager levelManager;
     public TMP_Text totalCoinScoreText;
@@ -58,7 +59,8 @@ public class PlayerSpawner : MonoBehaviour
         controller.levelManager = levelManager;
         stateMachine.levelManager = levelManager;
         levelManager.playerStateMachine = stateMachine;
-
+        
+        spawnedPlayerController = controller;
         controller.totalCoinScoreText = totalCoinScoreText;
         controller.currentCoinScoreText = currentCoinScoreText;
 

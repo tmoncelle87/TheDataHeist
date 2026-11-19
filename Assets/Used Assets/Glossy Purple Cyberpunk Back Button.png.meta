@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 5a03f0f77107bd244968bb39d8e87c2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1325930685633549449
+    second: Glossy Purple Cyberpunk Back Button_0
+  - first:
+      213: 6600575838058200130
+    second: Glossy Purple Cyberpunk Back Button_1
+  - first:
+      213: -8498043826382948181
+    second: Glossy Purple Cyberpunk Back Button_2
+  - first:
+      213: 413125137738931883
+    second: Glossy Purple Cyberpunk Back Button_3
+  - first:
+      213: -7005753531079746913
+    second: Glossy Purple Cyberpunk Back Button_4
+  - first:
+      213: 111377466446233676
+    second: Glossy Purple Cyberpunk Back Button_5
+  - first:
+      213: -1243646043773396284
+    second: Glossy Purple Cyberpunk Back Button_6
+  - first:
+      213: 6070414150222097705
+    second: Glossy Purple Cyberpunk Back Button_7
+  - first:
+      213: 768630545117124580
+    second: Glossy Purple Cyberpunk Back Button_8
+  - first:
+      213: -3292397263665015419
+    second: Glossy Purple Cyberpunk Back Button_9
+  - first:
+      213: 4368419558979977450
+    second: Glossy Purple Cyberpunk Back Button_10
+  - first:
+      213: 6109978706039963631
+    second: Glossy Purple Cyberpunk Back Button_11
+  - first:
+      213: -2500524672518954037
+    second: Glossy Purple Cyberpunk Back Button_12
+  - first:
+      213: -5896545855780202920
+    second: Glossy Purple Cyberpunk Back Button_13
+  - first:
+      213: 1169027104281480722
+    second: Glossy Purple Cyberpunk Back Button_14
+  - first:
+      213: -2855669808155877791
+    second: Glossy Purple Cyberpunk Back Button_15
+  - first:
+      213: -2062634512529850716
+    second: Glossy Purple Cyberpunk Back Button_16
+  - first:
+      213: -6872879178930647939
+    second: Glossy Purple Cyberpunk Back Button_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_0
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1084
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9845af9fee6a66210800000000000000
+      internalID: 1325930685633549449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_1
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1062
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c3c7cd0c4f99b50800000000000000
+      internalID: 6600575838058200130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_2
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1036
+        width: 160
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba83eba1a22e01a80800000000000000
+      internalID: -8498043826382948181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_3
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1024
+        width: 61
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae96babf17bbb500800000000000000
+      internalID: 413125137738931883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_4
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1038
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a9d04184096ce90800000000000000
+      internalID: -7005753531079746913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_5
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1042
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40c2833731bb8100800000000000000
+      internalID: 111377466446233676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_6
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1036
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca1196238eadbee0800000000000000
+      internalID: -1243646043773396284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_7
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1044
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d2e77d1817e3450800000000000000
+      internalID: 6070414150222097705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 37
+        width: 1056
+        height: 988
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7983d8869baaa00800000000000000
+      internalID: 768630545117124580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_9
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 889
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58557cfe12e0f42d0800000000000000
+      internalID: -3292397263665015419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_10
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 860
+        width: 94
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0cedaa17ebf9c30800000000000000
+      internalID: 4368419558979977450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_11
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 854
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef76b6d2410bc450800000000000000
+      internalID: 6109978706039963631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_12
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 329
+        width: 45
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc368660f0a5c4dd0800000000000000
+      internalID: -2500524672518954037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_13
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 377
+        width: 159
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8565b6019c24b2ea0800000000000000
+      internalID: -5896545855780202920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_14
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 362
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e408325f7393010800000000000000
+      internalID: 1169027104281480722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_15
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 318
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e9f01807f9e58d0800000000000000
+      internalID: -2855669808155877791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_16
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 163
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae7233d6dc0063e0800000000000000
+      internalID: -2062634512529850716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glossy Purple Cyberpunk Back Button_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 164
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c09a30dc0ae90a0800000000000000
+      internalID: -6872879178930647939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glossy Purple Cyberpunk Back Button_0: 1325930685633549449
+      Glossy Purple Cyberpunk Back Button_1: 6600575838058200130
+      Glossy Purple Cyberpunk Back Button_10: 4368419558979977450
+      Glossy Purple Cyberpunk Back Button_11: 6109978706039963631
+      Glossy Purple Cyberpunk Back Button_12: -2500524672518954037
+      Glossy Purple Cyberpunk Back Button_13: -5896545855780202920
+      Glossy Purple Cyberpunk Back Button_14: 1169027104281480722
+      Glossy Purple Cyberpunk Back Button_15: -2855669808155877791
+      Glossy Purple Cyberpunk Back Button_16: -2062634512529850716
+      Glossy Purple Cyberpunk Back Button_17: -6872879178930647939
+      Glossy Purple Cyberpunk Back Button_2: -8498043826382948181
+      Glossy Purple Cyberpunk Back Button_3: 413125137738931883
+      Glossy Purple Cyberpunk Back Button_4: -7005753531079746913
+      Glossy Purple Cyberpunk Back Button_5: 111377466446233676
+      Glossy Purple Cyberpunk Back Button_6: -1243646043773396284
+      Glossy Purple Cyberpunk Back Button_7: 6070414150222097705
+      Glossy Purple Cyberpunk Back Button_8: 768630545117124580
+      Glossy Purple Cyberpunk Back Button_9: -3292397263665015419
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

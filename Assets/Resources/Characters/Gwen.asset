@@ -21,8 +21,8 @@ MonoBehaviour:
   abilityDescription: Allows Gwen to jump a second time while airborne, giving her
     extra height and distance before touching the ground.
   characterSprite: {fileID: 4858871771633659845, guid: 81ea1485e56de2f42abb5033d4449227, type: 3}
-  runAnimation: {fileID: 0}
-  slideSprite: {fileID: 0}
-  jumpSprite: {fileID: 0}
+  runAnimation: {fileID: 7400000, guid: 27ab5db07af6aa540bb8e6aa7ec97954, type: 2}
+  slideSprite: {fileID: 4479147116033921670, guid: bd960d98284a4bf4daaa688d4ff309dd, type: 3}
+  jumpSprite: {fileID: -7117890295085297829, guid: ab30543bead3e7a479a6cea3879c29a7, type: 3}
   jumpForce: 12
   unlocked: 0
