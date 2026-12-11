@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 933763167cfbdda48b372f10f9bd9e95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6076782203777508351
+    second: Dash run 3_0
+  - first:
+      213: 1813603175851325195
+    second: Dash run 3_1
+  - first:
+      213: -3057752824735386927
+    second: Dash run 3_2
+  - first:
+      213: 6994843439697794078
+    second: Dash run 3_3
+  - first:
+      213: -5037361457661363679
+    second: Dash run 3_4
+  - first:
+      213: 8502984213586340938
+    second: Dash run 3_5
+  - first:
+      213: 8558068490180203593
+    second: Dash run 3_6
+  - first:
+      213: 7763866320854241616
+    second: Dash run 3_7
+  - first:
+      213: 5893333638398011470
+    second: Dash run 3_8
+  - first:
+      213: -3670825313055059705
+    second: Dash run 3_9
+  - first:
+      213: -894995296678769354
+    second: Dash run 3_10
+  - first:
+      213: -7634391569540449274
+    second: Dash run 3_11
+  - first:
+      213: -1712215745091767399
+    second: Dash run 3_12
+  - first:
+      213: 1043661394165343891
+    second: Dash run 3_13
+  - first:
+      213: -7886478845797884395
+    second: Dash run 3_14
+  - first:
+      213: -7253882910395069316
+    second: Dash run 3_15
+  - first:
+      213: 1320120461789631096
+    second: Dash run 3_16
+  - first:
+      213: -1456181821740613799
+    second: Dash run 3_17
+  - first:
+      213: 8716499829605952974
+    second: Dash run 3_18
+  - first:
+      213: -1855684384742066850
+    second: Dash run 3_19
+  - first:
+      213: 8948698758104467459
+    second: Dash run 3_20
+  - first:
+      213: -6693438668169224197
+    second: Dash run 3_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dash run 3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1192
+        height: 1283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3e299d731155450800000000000000
+      internalID: 6076782203777508351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_1
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1206
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b077324ca763b2910800000000000000
+      internalID: 1813603175851325195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_2
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 954
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d233bea10ea095d0800000000000000
+      internalID: -3057752824735386927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 960
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1498a25c0da21160800000000000000
+      internalID: 6994843439697794078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 879
+        width: 17
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ab9de7172b71ab0800000000000000
+      internalID: -5037361457661363679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_5
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 840
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c619d671ba00670800000000000000
+      internalID: 8502984213586340938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_6
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 687
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94497a003fd54c670800000000000000
+      internalID: 8558068490180203593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_7
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 663
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051d22ab84bcebb60800000000000000
+      internalID: 7763866320854241616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_8
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 661
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48e29b48b359c150800000000000000
+      internalID: 5893333638398011470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_9
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 667
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70157de93db9e0dc0800000000000000
+      internalID: -3670825313055059705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 647
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d01d105865493f0800000000000000
+      internalID: -894995296678769354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_11
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 625
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cfd45f0513d0690800000000000000
+      internalID: -7634391569540449274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_12
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 599
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99379fef9dcfc38e0800000000000000
+      internalID: -1712215745091767399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_13
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 577
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396a3092284db7e00800000000000000
+      internalID: 1043661394165343891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_14
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 471
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e959b26499d8290800000000000000
+      internalID: -7886478845797884395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_15
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 372
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c00abfce7055b90800000000000000
+      internalID: -7253882910395069316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_16
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 383
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87212b1d092025210800000000000000
+      internalID: 1320120461789631096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_17
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 337
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ff4ca295a9acbe0800000000000000
+      internalID: -1456181821740613799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_18
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 359
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd6a6cb96a37f870800000000000000
+      internalID: 8716499829605952974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_19
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 325
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55b53842e84f36e0800000000000000
+      internalID: -1855684384742066850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_20
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 215
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308cbc6bb1a203c70800000000000000
+      internalID: 8948698758104467459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dash run 3_21
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 17
+        width: 54
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffd8e1aef02c13a0800000000000000
+      internalID: -6693438668169224197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dash run 3_0: 6076782203777508351
+      Dash run 3_1: 1813603175851325195
+      Dash run 3_10: -894995296678769354
+      Dash run 3_11: -7634391569540449274
+      Dash run 3_12: -1712215745091767399
+      Dash run 3_13: 1043661394165343891
+      Dash run 3_14: -7886478845797884395
+      Dash run 3_15: -7253882910395069316
+      Dash run 3_16: 1320120461789631096
+      Dash run 3_17: -1456181821740613799
+      Dash run 3_18: 8716499829605952974
+      Dash run 3_19: -1855684384742066850
+      Dash run 3_2: -3057752824735386927
+      Dash run 3_20: 8948698758104467459
+      Dash run 3_21: -6693438668169224197
+      Dash run 3_3: 6994843439697794078
+      Dash run 3_4: -5037361457661363679
+      Dash run 3_5: 8502984213586340938
+      Dash run 3_6: 8558068490180203593
+      Dash run 3_7: 7763866320854241616
+      Dash run 3_8: 5893333638398011470
+      Dash run 3_9: -3670825313055059705
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

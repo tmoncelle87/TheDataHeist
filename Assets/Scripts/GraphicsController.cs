@@ -61,31 +61,41 @@ public class GraphicsController : MonoBehaviour
 
             if (resolutionDropdown != null)
             {
-                resolutionDropdown.value = resIndex;
+                resolutionDropdown.SetValueWithoutNotify(resIndex);
             }
         }
     }
 
-    //Sets V-Sync settings
     public void SetVSync(bool isVSyncOn)
     {
-        PlayerPrefs.SetInt("VSync", isVSyncOn ? 1 : 0);
-
         if (isVSyncOn)
         {
+            PlayerPrefs.SetInt("VSync", 1);
             QualitySettings.vSyncCount = 1;
         }
         else
         {
+            PlayerPrefs.SetInt("VSync", 0);
             QualitySettings.vSyncCount = 0;
             Application.targetFrameRate = 60;
         }
+
+        PlayerPrefs.Save();
     }
 
-    //Sets fullscreen settings
     public void SetFullscreen(bool isFullscreen)
     {
-        PlayerPrefs.SetInt("Fullscreen", isFullscreen ? 1 : 0);
+        if (isFullscreen)
+        {
+            PlayerPrefs.SetInt("Fullscreen", 1);
+        }
+        else
+        {
+            PlayerPrefs.SetInt("Fullscreen", 0);
+        }
+
+        PlayerPrefs.Save();
+
         Screen.fullScreen = isFullscreen;
 
         if (resolutionSection != null)
@@ -94,13 +104,11 @@ public class GraphicsController : MonoBehaviour
         }
     }
 
-    //Sets resolution based on dropdown selection
     private void UpdateResolutionDropdownText()
     {
         if (resolutionDropdown == null)
             return;
 
-        //Clears the old dropdown options
         resolutionDropdown.ClearOptions();
 
         //Creates the dropdown text using the resolution values set in Unity
@@ -116,21 +124,17 @@ public class GraphicsController : MonoBehaviour
     }
     public void SetResolution(int dropdownIndex)
     {
-        Debug.Log("Resolution dropdown changed to index: " + dropdownIndex);
         PlayerPrefs.SetInt("Resolution", dropdownIndex);
         PlayerPrefs.Save();
         switch (dropdownIndex)
         {
             case 0:
-                Debug.Log("Setting resolution to: " + resolution1Width + " x " + resolution1Height);
                 Screen.SetResolution(resolution1Width, resolution1Height, Screen.fullScreen);
                 break;
             case 1:
-                Debug.Log("Setting resolution to: " + resolution2Width + " x " + resolution2Height);
                 Screen.SetResolution(resolution2Width, resolution2Height, Screen.fullScreen);
                 break;
             case 2:
-                Debug.Log("Setting resolution to: " + resolution3Width + " x " + resolution3Height);
                 Screen.SetResolution(resolution3Width, resolution3Height, Screen.fullScreen);
                 break;
         }

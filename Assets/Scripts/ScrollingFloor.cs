@@ -13,7 +13,8 @@ public class ScrollingFloor : MonoBehaviour
 
     void Update()
     {
-        //Stops floor movement after death or level completion
+        //Stops floor movement after death or level completion.
+        //During time timescale = 0f this stops moving but update still continues to run/execute
         if (levelManager != null &&
             (levelManager.currentState == LevelManager.LevelState.GameOver ||
              levelManager.currentState == LevelManager.LevelState.Complete))

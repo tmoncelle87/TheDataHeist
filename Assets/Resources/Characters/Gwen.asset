@@ -15,14 +15,15 @@ MonoBehaviour:
   characterId: 2
   playerPrefab: {fileID: 3136272609810730689, guid: fc3a8ee8af4be5d44b65bbc494dd8fcf, type: 3}
   characterName: Gwen
-  description: A skilled cyber runner with enhanced mobility, allowing her to recover
-    from difficult jumps and reach areas other characters cannot.
+  description: A fearless cyber runner who defies gravity with her double jump.
+  abilitySprite: {fileID: 2836232540977635257, guid: 8e4a4b9a9e90d2443a5a7aa53996b7eb, type: 3}
   abilityName: Double Jump
+  abilityType: 1
   abilityDescription: Allows Gwen to jump a second time while airborne, giving her
     extra height and distance before touching the ground.
   characterSprite: {fileID: 4858871771633659845, guid: 81ea1485e56de2f42abb5033d4449227, type: 3}
   runAnimation: {fileID: 7400000, guid: 27ab5db07af6aa540bb8e6aa7ec97954, type: 2}
   slideSprite: {fileID: 4479147116033921670, guid: bd960d98284a4bf4daaa688d4ff309dd, type: 3}
   jumpSprite: {fileID: -7117890295085297829, guid: ab30543bead3e7a479a6cea3879c29a7, type: 3}
-  jumpForce: 12
+  jumpForce: 8
   unlocked: 0

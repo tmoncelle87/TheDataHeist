@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17d752f7f11de77448f8aa9e518f7f40, type: 3}
+  m_Name: Dash
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterId: 3
+  playerPrefab: {fileID: 3136272609810730689, guid: fc3a8ee8af4be5d44b65bbc494dd8fcf, type: 3}
+  characterName: Dash
+  description: Dash is a quick cool guy!
+  abilitySprite: {fileID: -3685311185048900742, guid: 9f48ca07f91d85f48a208b9558c6ee65, type: 3}
+  abilityName: Dash
+  abilityType: 3
+  abilityDescription: 
+  characterSprite: {fileID: -1135621505308342891, guid: 00f49d5d263b58e4fa4cc6651aecfd62, type: 3}
+  runAnimation: {fileID: 7400000, guid: ce7127260ca306545be2d4695a0ee708, type: 2}
+  slideSprite: {fileID: 6427459930373955806, guid: 5bc1361ea50d95849a1ae8bcc99bffd7, type: 3}
+  jumpSprite: {fileID: -3840062957468790451, guid: e9a5b85bc9d4eec47a7f59cd1605a9c9, type: 3}
+  jumpForce: 8
+  unlocked: 0

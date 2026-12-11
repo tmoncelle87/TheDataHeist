@@ -15,8 +15,10 @@ MonoBehaviour:
   characterId: 1
   playerPrefab: {fileID: 3136272609810730689, guid: fc3a8ee8af4be5d44b65bbc494dd8fcf, type: 3}
   characterName: Thane
-  description: Thane does absolutely nothing special at all
-  abilityName: De Nada
+  description: Thane is a skilled runner who relies on quick reflexes and precise
+    movement rather than special abilities.
+  abilityName: None
+  abilityType: 0
   abilityDescription: 
   characterSprite: {fileID: 1143600996871017619, guid: c641124dd2b21e44fabbe0a7f8a377f0, type: 3}
   runAnimation: {fileID: 7400000, guid: 40ad2a2b271c99346835bac939f22efd, type: 2}

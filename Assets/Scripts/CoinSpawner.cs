@@ -35,7 +35,7 @@ public class CoinSpawner : MonoBehaviour
     {
         int coinAmount = Random.Range(minCoins, maxCoins + 1);
 
-        // Tracks where coins have already spawned.
+        //Tracks where coins have already spawned
         List<Vector3> spawnedPositions = new List<Vector3>();
 
         for (int i = 0; i < coinAmount; i++)
@@ -53,7 +53,7 @@ public class CoinSpawner : MonoBehaviour
 
                 bool tooClose = false;
 
-                // Checks distance from previously spawned coins.
+                //Checks horizontal distance from previously spawned coins
                 foreach (Vector3 position in spawnedPositions)
                 {
                     if (Mathf.Abs(position.x - randomX) < minCoinSpacing)
@@ -66,7 +66,7 @@ public class CoinSpawner : MonoBehaviour
                 if (tooClose)
                     continue;
 
-                // Checks for existing obstacles.
+                //Checks for existing obstacles
                 Vector3 worldPosition =
                     transform.TransformPoint(localPosition);
 
@@ -79,7 +79,7 @@ public class CoinSpawner : MonoBehaviour
                 if (existingObject != null)
                     continue;
 
-                // Spawns the coin.
+                //Spawns the coin if all spacing(coins) and collision(objects) checks pass
                 GameObject newCoin = Instantiate(
                     coinPrefab,
                     transform

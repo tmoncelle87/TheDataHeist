@@ -5,15 +5,15 @@ using UnityEngine.InputSystem;
 
 public class ControlsManagerScript : MonoBehaviour
 {
-    //References UI button text boxes
     public TMP_Text jumpText;
     public TMP_Text slideText;
     public TMP_Text activateText;
+    public TMP_Text potionText;
 
-    //Saves keybinds
     private KeyCode jumpKeycode;
     private KeyCode slideKeycode;
     private KeyCode activateKeycode;
+    private KeyCode potionKeycode;
 
     private string actionToRebind = "";
 
@@ -21,8 +21,10 @@ public class ControlsManagerScript : MonoBehaviour
     {
         //Loads saved keys from PlayerPrefs, applying standard defaults just in case
         jumpKeycode = (KeyCode)Enum.Parse(typeof(KeyCode), PlayerPrefs.GetString("JumpKey", "Space"));
-        slideKeycode = (KeyCode)Enum.Parse(typeof(KeyCode), PlayerPrefs.GetString("SlideKey", "LeftShift"));
+        slideKeycode = (KeyCode)Enum.Parse(typeof(KeyCode), PlayerPrefs.GetString("SlideKey", "W"));
         activateKeycode = (KeyCode)Enum.Parse(typeof(KeyCode), PlayerPrefs.GetString("ActivateKey", "E"));
+        potionKeycode = (KeyCode)Enum.Parse(typeof(KeyCode), PlayerPrefs.GetString("PotionKey", "Q"));
+
         UpdateButtonText();
     }
 
@@ -32,9 +34,7 @@ public class ControlsManagerScript : MonoBehaviour
         if (actionToRebind == "")
             return;
 
-        //Keyboard input
-        if (Keyboard.current != null &&
-            Keyboard.current.anyKey.wasPressedThisFrame)
+        if (Keyboard.current != null && Keyboard.current.anyKey.wasPressedThisFrame)
         {
             foreach (var keyControl in Keyboard.current.allKeys)
             {
@@ -92,6 +92,10 @@ public class ControlsManagerScript : MonoBehaviour
         {
             activateText.text = "Press Key...";
         }
+        else if (actionName == "Potion" && potionText != null)
+        {
+            potionText.text = "Press Key...";
+        }
     }
 
  
@@ -100,7 +104,9 @@ public class ControlsManagerScript : MonoBehaviour
         //Checks if the key is already used by a different action
         if ((newKeycode == jumpKeycode && actionToRebind != "Jump") ||
             (newKeycode == slideKeycode && actionToRebind != "Slide") ||
-            (newKeycode == activateKeycode && actionToRebind != "Activate"))
+            (newKeycode == activateKeycode && actionToRebind != "Activate") ||
+            (newKeycode == potionKeycode && actionToRebind != "Potion") ||
+            newKeycode == KeyCode.Escape)
         {
             Debug.Log("That key is already in use! Try a different one.");
             actionToRebind = ""; //Stops listening for new keybind
@@ -108,7 +114,6 @@ public class ControlsManagerScript : MonoBehaviour
             return; //Exits the method immediately so the reused keybind doesn't save
         }
 
-        //Assigns the new key and saves it to PlayerPrefs
         if (actionToRebind == "Jump")
         {
             jumpKeycode = newKeycode;
@@ -124,6 +129,11 @@ public class ControlsManagerScript : MonoBehaviour
             activateKeycode = newKeycode;
             PlayerPrefs.SetString("ActivateKey", newKeycode.ToString());
         }
+        else if (actionToRebind == "Potion")
+        {
+            potionKeycode = newKeycode;
+            PlayerPrefs.SetString("PotionKey", newKeycode.ToString());
+        }
         PlayerPrefs.Save();
 
         Debug.Log("Successfully saved " + actionToRebind + " as the " + newKeycode.ToString() + " key!");
@@ -134,7 +144,6 @@ public class ControlsManagerScript : MonoBehaviour
         UpdateButtonText();
     }
 
-    //Updates all button text
     private void UpdateButtonText()
     {
         if (jumpText != null)
@@ -145,6 +154,8 @@ public class ControlsManagerScript : MonoBehaviour
 
         if (activateText != null)
             activateText.text = activateKeycode.ToString();
+        if (potionText != null)
+            potionText.text = potionKeycode.ToString();
     }
 
 

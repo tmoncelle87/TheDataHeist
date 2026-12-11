@@ -1,6 +1,5 @@
 using UnityEngine;
 using TMPro;
-
 public class PlayerSpawner : MonoBehaviour
 {
     public PlayerController spawnedPlayerController;
@@ -8,15 +7,16 @@ public class PlayerSpawner : MonoBehaviour
     public LevelManager levelManager;
     public TMP_Text totalCoinScoreText;
     public TMP_Text currentCoinScoreText;
+    public TMP_Text potionNameText;
+    public TMP_Text potionQuantityText;
 
-    void Start()
-    {
-        SpawnPlayer();
-    }
+    public GameObject doubleCoinsImage;
+    public GameObject speedSlowImage;
+    public GameObject shieldImage;
+    public GameObject potionDisplay;
 
     public void SpawnPlayer()
     {
-        //Gets selected character or defaults to character 1
         CharacterData selectedCharacter =
             CharacterSelection.GetSelectedCharacter();
 
@@ -37,7 +37,6 @@ public class PlayerSpawner : MonoBehaviour
             spawnPoint.rotation
         );
 
-        //Gets the scripts attached to the spawned player.
         PlayerStateMachine stateMachine =
             player.GetComponent<PlayerStateMachine>();
 
@@ -59,11 +58,20 @@ public class PlayerSpawner : MonoBehaviour
         controller.levelManager = levelManager;
         stateMachine.levelManager = levelManager;
         levelManager.playerStateMachine = stateMachine;
-        
+
         spawnedPlayerController = controller;
+
+        //Assigns the player's coin display.
         controller.totalCoinScoreText = totalCoinScoreText;
         controller.currentCoinScoreText = currentCoinScoreText;
 
-        Debug.Log("Spawned: " + selectedCharacter.characterName);
+        //Assigns the selected potion and potion display.
+        controller.selectedPotion = levelManager.selectedPotion;
+        controller.potionNameText = potionNameText;
+        controller.potionQuantityText = potionQuantityText;
+        controller.doubleCoinsImage = doubleCoinsImage;
+        controller.speedSlowImage = speedSlowImage;
+        controller.shieldImage = shieldImage;
+        controller.PotionDisplay = potionDisplay;
     }
 }

@@ -6,7 +6,6 @@ public static class CharacterSelection
 
     public static CharacterData GetSelectedCharacter()
     {
-        //Defaults to character 1 if nothing is saved
         int selectedId = PlayerPrefs.GetInt(SELECTED_CHARACTER_KEY, 1);
 
         //Loads all available characters
@@ -15,15 +14,16 @@ public static class CharacterSelection
 
         CharacterData defaultCharacter = null;
 
+        //Finds the selected character and identifies the default character
         foreach (CharacterData character in characters)
         {
-            //Finds the default character
+         
             if (character.characterId == 1)
             {
                 defaultCharacter = character;
             }
 
-            //Returns the selected character
+
             if (character.characterId == selectedId)
             {
                 return character;

@@ -9,6 +9,7 @@ public class ObstacleSpawner : MonoBehaviour
     public GameObject slideObstaclePrefab;
 
     public float spawnChance = 0.5f;
+    public float spawnChanceIncrease = 0.1f;
 
     public float minXOffset = -2f;
     public float maxXOffset = 2f;
@@ -18,6 +19,10 @@ public class ObstacleSpawner : MonoBehaviour
 
     private Transform lastCheckedFloor;
 
+    public void Start()
+    {
+        UpdateSpawnChance();
+    }
     void Update()
     {
         if (levelManager.currentState != LevelManager.LevelState.Running)
@@ -36,6 +41,14 @@ public class ObstacleSpawner : MonoBehaviour
                 TrySpawnObstacle(lastCheckedFloor);
             }
         }
+    }
+
+    //Increases the obstacle spawn chance based on the current level.
+    private void UpdateSpawnChance()
+    {
+        spawnChance = Mathf.Clamp01(
+            spawnChance + (LevelTracker.CurrentLevel - 1) * spawnChanceIncrease
+        );
     }
 
     void TrySpawnObstacle(Transform floor)

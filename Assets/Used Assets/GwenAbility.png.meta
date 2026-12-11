@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 8e4a4b9a9e90d2443a5a7aa53996b7eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2836232540977635257
+    second: GwenAbility_0
+  - first:
+      213: 8249543579237450767
+    second: GwenAbility_1
+  - first:
+      213: 3404298048290615231
+    second: GwenAbility_2
+  - first:
+      213: -7682633251009335561
+    second: GwenAbility_3
+  - first:
+      213: 762548262303152690
+    second: GwenAbility_4
+  - first:
+      213: -9034314094585020396
+    second: GwenAbility_5
+  - first:
+      213: -1201164374601369511
+    second: GwenAbility_6
+  - first:
+      213: 7702816704596971159
+    second: GwenAbility_7
+  - first:
+      213: 8262310258474041772
+    second: GwenAbility_8
+  - first:
+      213: 3609001845164470148
+    second: GwenAbility_9
+  - first:
+      213: 3766648976754100365
+    second: GwenAbility_10
+  - first:
+      213: -8502190198584339994
+    second: GwenAbility_11
+  - first:
+      213: -6865199897805366501
+    second: GwenAbility_12
+  - first:
+      213: 8768228152351188439
+    second: GwenAbility_13
+  - first:
+      213: -8845209762234469081
+    second: GwenAbility_14
+  - first:
+      213: -8023691488614507650
+    second: GwenAbility_15
+  - first:
+      213: 5775106096085939050
+    second: GwenAbility_16
+  - first:
+      213: 1850626488000713492
+    second: GwenAbility_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GwenAbility_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1301
+        height: 1199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf106118725c5720800000000000000
+      internalID: 2836232540977635257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_1
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 473
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f048d876d244c7270800000000000000
+      internalID: 8249543579237450767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 422
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfeae5c90f7e3f20800000000000000
+      internalID: 3404298048290615231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_3
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 244
+        width: 9
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7feebf533cdc16590800000000000000
+      internalID: -7682633251009335561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_4
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 269
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23abbaaba9d159a00800000000000000
+      internalID: 762548262303152690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_5
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 272
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41084f2623baf9280800000000000000
+      internalID: -9034314094585020396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_6
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 260
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958f7078d5b945fe0800000000000000
+      internalID: -1201164374601369511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_7
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 263
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e82774bf6e5ea60800000000000000
+      internalID: 7702816704596971159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_8
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 236
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1496c876f99a270800000000000000
+      internalID: 8262310258474041772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 250
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fe1ce8e00c51230800000000000000
+      internalID: 3609001845164470148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_10
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 258
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88440da943d54430800000000000000
+      internalID: 3766648976754100365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_11
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 211
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e192989f07220a80800000000000000
+      internalID: -8502190198584339994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_12
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 210
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b534bf019e9b0a0800000000000000
+      internalID: -6865199897805366501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_13
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 145
+        width: 17
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5e87a6c010fa970800000000000000
+      internalID: 8768228152351188439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_14
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 177
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725723ec5908f3580800000000000000
+      internalID: -8845209762234469081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_15
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 116
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b9ec93a1f16a090800000000000000
+      internalID: -8023691488614507650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_16
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 113
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a633565856c452050800000000000000
+      internalID: 5775106096085939050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GwenAbility_17
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 96
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413163d5cfebea910800000000000000
+      internalID: 1850626488000713492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GwenAbility_0: 2836232540977635257
+      GwenAbility_1: 8249543579237450767
+      GwenAbility_10: 3766648976754100365
+      GwenAbility_11: -8502190198584339994
+      GwenAbility_12: -6865199897805366501
+      GwenAbility_13: 8768228152351188439
+      GwenAbility_14: -8845209762234469081
+      GwenAbility_15: -8023691488614507650
+      GwenAbility_16: 5775106096085939050
+      GwenAbility_17: 1850626488000713492
+      GwenAbility_2: 3404298048290615231
+      GwenAbility_3: -7682633251009335561
+      GwenAbility_4: 762548262303152690
+      GwenAbility_5: -9034314094585020396
+      GwenAbility_6: -1201164374601369511
+      GwenAbility_7: 7702816704596971159
+      GwenAbility_8: 8262310258474041772
+      GwenAbility_9: 3609001845164470148
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

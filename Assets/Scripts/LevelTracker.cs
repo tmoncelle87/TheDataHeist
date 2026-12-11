@@ -1,6 +1,4 @@
-
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public static class LevelTracker
 {
@@ -39,14 +37,15 @@ public static class LevelTracker
 
     public static void CompleteCurrentLevel()
     {
-        //Marrks the current level as completed
+        
         PlayerPrefs.SetInt(
             COMPLETED_LEVEL_KEY + CurrentLevel, 1);
 
-        //Unlocks the next level if it is not already unlocked
+        
         int nextLevel = CurrentLevel + 1;
 
-        if (nextLevel > HighestUnlockedLevel)
+        //Unlocks the next level if it is not already unlocked
+        if (nextLevel <= 6 && nextLevel > HighestUnlockedLevel)
         {
             HighestUnlockedLevel = nextLevel;
         }

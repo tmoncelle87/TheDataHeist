@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17d752f7f11de77448f8aa9e518f7f40, type: 3}
+  m_Name: Goldie
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterId: 4
+  playerPrefab: {fileID: 3136272609810730689, guid: fc3a8ee8af4be5d44b65bbc494dd8fcf, type: 3}
+  characterName: Goldie
+  description: Goldie is a blinged-out character with a magnetic ability that attracts
+    nearby coins.
+  abilitySprite: {fileID: 5843278242663462101, guid: d3f278c181c1d964ba9a2a323412e700, type: 3}
+  abilityName: Magnet
+  abilityType: 2
+  abilityDescription: Activates a magnetic field that attracts nearby coins, allowing
+    Goldie to collect coins from a greater distance.
+  characterSprite: {fileID: -3328373450306542146, guid: d46c7192720969c43a27c306ca3b5c35, type: 3}
+  runAnimation: {fileID: 7400000, guid: e64feb94357cebe4eb40356be12416da, type: 2}
+  slideSprite: {fileID: -3062973623381280878, guid: 546f07009b646c642a632a766b5a870d, type: 3}
+  jumpSprite: {fileID: -3280751531075721003, guid: 8e0a237bbde6fa84f8462a3d9703e96b, type: 3}
+  jumpForce: 8
+  unlocked: 0

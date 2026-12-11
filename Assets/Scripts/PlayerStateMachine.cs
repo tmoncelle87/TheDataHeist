@@ -1,34 +1,27 @@
-
-using System.Numerics;
 using UnityEngine;
+using static CharacterData;
 
 public enum PlayerState
 {
     Running,
     Jumping,
     Sliding,
+    Ability,
     Completed
 }
 
 public class PlayerStateMachine : MonoBehaviour
 {
-
-
     public LevelManager levelManager;
-
-
     public CharacterData characterData;
-
     public SpriteRenderer spriteRenderer;
-    public Animator animator;
 
+    public Animator animator;
     public AnimationClip baseRunClip;
 
-    [SerializeField]
-    private PlayerState displayedState = PlayerState.Running;
-
+    
+    [SerializeField] private PlayerState displayedState = PlayerState.Running;
     public PlayerState currentState => displayedState;
-
     private bool initialized = false;
 
     void Awake()
@@ -52,8 +45,7 @@ public class PlayerStateMachine : MonoBehaviour
             return;
         }
 
-        //Loads the selected character's running animation if the
-        //level is not complete and the required animations exist.
+        //Replaces the default running animation with the selected character's animation
         if (baseRunClip != null
             && characterData != null
             && characterData.runAnimation != null
@@ -73,6 +65,14 @@ public class PlayerStateMachine : MonoBehaviour
         ChangeState(PlayerState.Running);
     }
 
+    public void DisplayAbilitySprite()
+    {
+        if (characterData.abilitySprite == null)
+            return;
+
+        animator.enabled = false;
+        spriteRenderer.sprite = characterData.abilitySprite;
+    }
     public void ChangeState(PlayerState newState)
     {
         if (initialized && currentState == newState)
@@ -103,6 +103,10 @@ public class PlayerStateMachine : MonoBehaviour
             case PlayerState.Completed:
                 Complete();
                 break;
+
+            case PlayerState.Ability:
+                DisplayAbilitySprite();
+                break;
         }
 
         Debug.Log("Player State Changed To: " + currentState);
@@ -110,10 +114,8 @@ public class PlayerStateMachine : MonoBehaviour
 
     private void Complete()
     {
-        //Stops the player's running animation.
         animator.enabled = false;
 
-        //Displays the character's default sprite.
         spriteRenderer.sprite = characterData.characterSprite;
     }
 
@@ -126,19 +128,15 @@ public class PlayerStateMachine : MonoBehaviour
 
     private void Jump()
     {
-        //Stops the running animation.
         animator.enabled = false;
 
-        //Display the selected character's jump sprite.
         spriteRenderer.sprite = characterData.jumpSprite;
     }
 
     private void Slide()
     {
-        //Stop the running animation.
         animator.enabled = false;
 
-        //Display the selected character's slide sprite.
         spriteRenderer.sprite = characterData.slideSprite;
     }
 }

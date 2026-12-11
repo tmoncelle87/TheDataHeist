@@ -11,18 +11,18 @@ public class AnyKeyStart : MonoBehaviour
         bool keyboardPressed =
             Keyboard.current != null &&
             Keyboard.current.anyKey.wasPressedThisFrame;
-        
-        bool mousePressed =
-            Mouse.current != null &&
-            Mouse.current.leftButton.wasPressedThisFrame;
 
-        //This checks if a key or left mouse button was pressed
+        bool mousePressed =
+          Mouse.current != null &&
+          (Mouse.current.leftButton.wasPressedThisFrame ||
+           Mouse.current.rightButton.wasPressedThisFrame);
+
         if (keyboardPressed || mousePressed)
         {
             inputPressed = true;
         }
 
-        //If an input was detected then the Main menu will load after the key or the left mouse button is released
+        //If an input was detected then the Main menu will load after the key or the mouse button is released
         if (inputPressed)
         {
             bool keyboardReleased =
@@ -31,7 +31,8 @@ public class AnyKeyStart : MonoBehaviour
 
             bool mouseReleased =
                 Mouse.current == null ||
-                !Mouse.current.leftButton.isPressed;
+                (!Mouse.current.leftButton.isPressed &&
+                !Mouse.current.rightButton.isPressed);
 
             if (keyboardReleased && mouseReleased)
             {

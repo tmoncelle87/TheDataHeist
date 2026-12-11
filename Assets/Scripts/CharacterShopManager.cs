@@ -5,7 +5,9 @@ using UnityEngine;
 
 public class CharacterShopManager : MonoBehaviour
 {
+    public PlayerCardManager playerCardManager;
     public TMP_Text abilityNameText;
+    public TMP_Text characterNameText;
     public Transform characterSpawnPoint;
     public float characterPreviewScale = 1.2f;
 
@@ -16,7 +18,7 @@ public class CharacterShopManager : MonoBehaviour
 
     private void OnEnable()
     {
-        // Loads all available characters
+        //Loads all available characters
         characters = Resources.LoadAll<CharacterData>("Characters");
 
         if (characters.Length == 0)
@@ -25,11 +27,9 @@ public class CharacterShopManager : MonoBehaviour
             return;
         }
 
-        // Sorts the characters by their IDs
-        Array.Sort(characters, (a, b) =>
-            a.characterId.CompareTo(b.characterId));
+        //Sorts the characters by their IDs
+        Array.Sort(characters, CompareCharacters);
 
-        // Finds the currently selected character
         CharacterData selectedCharacter =
             CharacterSelection.GetSelectedCharacter();
 
@@ -53,7 +53,6 @@ public class CharacterShopManager : MonoBehaviour
 
     private void OnDisable()
     {
-        // Removes the preview when the shop closes
         if (displayedCharacter != null)
         {
             Destroy(displayedCharacter);
@@ -66,7 +65,7 @@ public class CharacterShopManager : MonoBehaviour
         if (characters == null || characters.Length == 0)
             return;
 
-        // Moves to the next character
+        //Moves to the next character
         currentCharacterIndex++;
 
         if (currentCharacterIndex >= characters.Length)
@@ -80,7 +79,7 @@ public class CharacterShopManager : MonoBehaviour
         if (characters == null || characters.Length == 0)
             return;
 
-        // Moves to the previous character
+        //Moves to the previous character
         currentCharacterIndex--;
 
         if (currentCharacterIndex < 0)
@@ -93,12 +92,6 @@ public class CharacterShopManager : MonoBehaviour
     {
         CharacterData character = characters[currentCharacterIndex];
 
-        //Updates the displayed character's ability name
-        if (abilityNameText != null)
-        {
-            abilityNameText.text = character.abilityName;
-        }
-
         if (character == null ||
             character.playerPrefab == null ||
             characterSpawnPoint == null)
@@ -107,39 +100,48 @@ public class CharacterShopManager : MonoBehaviour
             return;
         }
 
-        // Removes the previous character
+        //Updates the displayed character's information
+        if (abilityNameText != null)
+        {
+            abilityNameText.text = "Ability: " +  character.abilityName;
+        }
+
+        if (characterNameText != null)
+        {
+            characterNameText.text = "Name: " + character.characterName;
+        }
+
+        //Removes the previous character
         if (displayedCharacter != null)
         {
             Destroy(displayedCharacter);
         }
 
-        // Spawns the new character
+        //Spawns the new character
         displayedCharacter = Instantiate(
             character.playerPrefab,
             characterSpawnPoint.position,
             characterSpawnPoint.rotation
         );
-        // Gets the spawned character's state machine
         PlayerStateMachine stateMachine =
             displayedCharacter.GetComponent<PlayerStateMachine>();
 
-        // Assigns the character's sprites and animations
+        //Assigns the character's sprites and animations
         if (stateMachine != null)
         {
             stateMachine.characterData = character;
         }
 
-        // Makes the character larger for the shop
         displayedCharacter.transform.localScale *= characterPreviewScale;
 
-        // Disables gameplay controls
+        //Disables gameplay controls
         PlayerController controller =
             displayedCharacter.GetComponent<PlayerController>();
 
         if (controller != null)
             controller.enabled = false;
 
-        // Stops physics and gravity
+        //Stops physics and gravity
         Rigidbody2D rb =
             displayedCharacter.GetComponent<Rigidbody2D>();
 
@@ -149,7 +151,7 @@ public class CharacterShopManager : MonoBehaviour
             rb.simulated = false;
         }
 
-        // Freezes the character's animation
+        //Freezes the character's animation
         Animator animator =
             displayedCharacter.GetComponentInChildren<Animator>();
 
@@ -157,5 +159,17 @@ public class CharacterShopManager : MonoBehaviour
             animator.speed = 0f;
 
         Debug.Log("Displaying: " + character.characterName);
+    }
+    private int CompareCharacters(CharacterData a, CharacterData b)
+    {
+        return a.characterId.CompareTo(b.characterId);
+    }
+    public void SelectCharacter()
+    {
+        CharacterSelection.SaveSelectedCharacter(
+            characters[currentCharacterIndex]
+        );
+
+        playerCardManager.UpdatePlayerCard();
     }
 }

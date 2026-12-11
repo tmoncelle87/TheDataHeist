@@ -1,0 +1,2977 @@
+fileFormatVersion: 2
+guid: 1fac41a8614ccfb43ac2c7b891caeac0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1203709711517799196
+    second: Neon Sci-Fi HUD Banner Frame_0
+  - first:
+      213: 2029800799037317521
+    second: Neon Sci-Fi HUD Banner Frame_1
+  - first:
+      213: -521802250117166580
+    second: Neon Sci-Fi HUD Banner Frame_2
+  - first:
+      213: 8314769155624578128
+    second: Neon Sci-Fi HUD Banner Frame_3
+  - first:
+      213: -6251919817035633882
+    second: Neon Sci-Fi HUD Banner Frame_4
+  - first:
+      213: -1765465974732198088
+    second: Neon Sci-Fi HUD Banner Frame_5
+  - first:
+      213: -6031432228162500264
+    second: Neon Sci-Fi HUD Banner Frame_6
+  - first:
+      213: 665103874197242566
+    second: Neon Sci-Fi HUD Banner Frame_7
+  - first:
+      213: 3293707697080010478
+    second: Neon Sci-Fi HUD Banner Frame_8
+  - first:
+      213: 4286306769281414072
+    second: Neon Sci-Fi HUD Banner Frame_9
+  - first:
+      213: 67824683886744690
+    second: Neon Sci-Fi HUD Banner Frame_10
+  - first:
+      213: -1200071380038608216
+    second: Neon Sci-Fi HUD Banner Frame_11
+  - first:
+      213: -803739354364334004
+    second: Neon Sci-Fi HUD Banner Frame_12
+  - first:
+      213: 280779576551190501
+    second: Neon Sci-Fi HUD Banner Frame_13
+  - first:
+      213: -2165623493000802926
+    second: Neon Sci-Fi HUD Banner Frame_14
+  - first:
+      213: -3161000279787493468
+    second: Neon Sci-Fi HUD Banner Frame_15
+  - first:
+      213: -1742425917454783952
+    second: Neon Sci-Fi HUD Banner Frame_16
+  - first:
+      213: -4530631358522465665
+    second: Neon Sci-Fi HUD Banner Frame_17
+  - first:
+      213: -7680848469246445743
+    second: Neon Sci-Fi HUD Banner Frame_18
+  - first:
+      213: -6518718768736219897
+    second: Neon Sci-Fi HUD Banner Frame_19
+  - first:
+      213: 7432641700537887984
+    second: Neon Sci-Fi HUD Banner Frame_20
+  - first:
+      213: 993342051657828585
+    second: Neon Sci-Fi HUD Banner Frame_21
+  - first:
+      213: 5676645159147436416
+    second: Neon Sci-Fi HUD Banner Frame_22
+  - first:
+      213: 5099362230248712660
+    second: Neon Sci-Fi HUD Banner Frame_23
+  - first:
+      213: -6704434793692712304
+    second: Neon Sci-Fi HUD Banner Frame_24
+  - first:
+      213: 6247130805895167251
+    second: Neon Sci-Fi HUD Banner Frame_25
+  - first:
+      213: -1270496468169349365
+    second: Neon Sci-Fi HUD Banner Frame_26
+  - first:
+      213: 7902890828004406233
+    second: Neon Sci-Fi HUD Banner Frame_27
+  - first:
+      213: -8009555292429434732
+    second: Neon Sci-Fi HUD Banner Frame_28
+  - first:
+      213: -4884055540610254891
+    second: Neon Sci-Fi HUD Banner Frame_29
+  - first:
+      213: -5721414109440151959
+    second: Neon Sci-Fi HUD Banner Frame_30
+  - first:
+      213: -7468502123582476967
+    second: Neon Sci-Fi HUD Banner Frame_31
+  - first:
+      213: -2721329586251204460
+    second: Neon Sci-Fi HUD Banner Frame_32
+  - first:
+      213: 325361101108476646
+    second: Neon Sci-Fi HUD Banner Frame_33
+  - first:
+      213: 5045787308132097562
+    second: Neon Sci-Fi HUD Banner Frame_34
+  - first:
+      213: -418315956662525434
+    second: Neon Sci-Fi HUD Banner Frame_35
+  - first:
+      213: -5133427168377267938
+    second: Neon Sci-Fi HUD Banner Frame_36
+  - first:
+      213: -1100336984243687068
+    second: Neon Sci-Fi HUD Banner Frame_37
+  - first:
+      213: 774252205496221469
+    second: Neon Sci-Fi HUD Banner Frame_38
+  - first:
+      213: 845944981280734993
+    second: Neon Sci-Fi HUD Banner Frame_39
+  - first:
+      213: 1602497208603895947
+    second: Neon Sci-Fi HUD Banner Frame_40
+  - first:
+      213: 5979107761951719862
+    second: Neon Sci-Fi HUD Banner Frame_41
+  - first:
+      213: -8898694591111105280
+    second: Neon Sci-Fi HUD Banner Frame_42
+  - first:
+      213: 527332475825316396
+    second: Neon Sci-Fi HUD Banner Frame_43
+  - first:
+      213: -611038605038917823
+    second: Neon Sci-Fi HUD Banner Frame_44
+  - first:
+      213: 7455842387825474417
+    second: Neon Sci-Fi HUD Banner Frame_45
+  - first:
+      213: -6280746991739906004
+    second: Neon Sci-Fi HUD Banner Frame_46
+  - first:
+      213: 8125084734287908489
+    second: Neon Sci-Fi HUD Banner Frame_47
+  - first:
+      213: -5706298537690061418
+    second: Neon Sci-Fi HUD Banner Frame_48
+  - first:
+      213: -4653030464783427896
+    second: Neon Sci-Fi HUD Banner Frame_49
+  - first:
+      213: -5029360807370431494
+    second: Neon Sci-Fi HUD Banner Frame_50
+  - first:
+      213: 1744130671508565977
+    second: Neon Sci-Fi HUD Banner Frame_51
+  - first:
+      213: 4153872045532742489
+    second: Neon Sci-Fi HUD Banner Frame_52
+  - first:
+      213: 3192746638161748015
+    second: Neon Sci-Fi HUD Banner Frame_53
+  - first:
+      213: -2609181794748741631
+    second: Neon Sci-Fi HUD Banner Frame_54
+  - first:
+      213: 1525908566678955616
+    second: Neon Sci-Fi HUD Banner Frame_55
+  - first:
+      213: -7161728864414806951
+    second: Neon Sci-Fi HUD Banner Frame_56
+  - first:
+      213: -7491633760898140338
+    second: Neon Sci-Fi HUD Banner Frame_57
+  - first:
+      213: 7474361302159105619
+    second: Neon Sci-Fi HUD Banner Frame_58
+  - first:
+      213: -4012465164729200471
+    second: Neon Sci-Fi HUD Banner Frame_59
+  - first:
+      213: -565697275525749725
+    second: Neon Sci-Fi HUD Banner Frame_60
+  - first:
+      213: -7223773803505057523
+    second: Neon Sci-Fi HUD Banner Frame_61
+  - first:
+      213: -5898365561595828701
+    second: Neon Sci-Fi HUD Banner Frame_62
+  - first:
+      213: 5446744485686071717
+    second: Neon Sci-Fi HUD Banner Frame_63
+  - first:
+      213: -2167143844666391475
+    second: Neon Sci-Fi HUD Banner Frame_64
+  - first:
+      213: 7340922897887294805
+    second: Neon Sci-Fi HUD Banner Frame_65
+  - first:
+      213: 6583672988836829179
+    second: Neon Sci-Fi HUD Banner Frame_66
+  - first:
+      213: -2989036730187558935
+    second: Neon Sci-Fi HUD Banner Frame_67
+  - first:
+      213: 5676765036639815600
+    second: Neon Sci-Fi HUD Banner Frame_68
+  - first:
+      213: 1742319786805933653
+    second: Neon Sci-Fi HUD Banner Frame_69
+  - first:
+      213: -3880775912228652796
+    second: Neon Sci-Fi HUD Banner Frame_70
+  - first:
+      213: -3197004326640837690
+    second: Neon Sci-Fi HUD Banner Frame_71
+  - first:
+      213: -3434618368005505350
+    second: Neon Sci-Fi HUD Banner Frame_72
+  - first:
+      213: 3018012688886512703
+    second: Neon Sci-Fi HUD Banner Frame_73
+  - first:
+      213: 5636417725250575412
+    second: Neon Sci-Fi HUD Banner Frame_74
+  - first:
+      213: 1977835174771669292
+    second: Neon Sci-Fi HUD Banner Frame_75
+  - first:
+      213: -7539579367795493421
+    second: Neon Sci-Fi HUD Banner Frame_76
+  - first:
+      213: -2524902126191970523
+    second: Neon Sci-Fi HUD Banner Frame_77
+  - first:
+      213: -5892418341444030282
+    second: Neon Sci-Fi HUD Banner Frame_78
+  - first:
+      213: 7684808262188356329
+    second: Neon Sci-Fi HUD Banner Frame_79
+  - first:
+      213: 4049912958671665663
+    second: Neon Sci-Fi HUD Banner Frame_80
+  - first:
+      213: 1158437558226994994
+    second: Neon Sci-Fi HUD Banner Frame_81
+  - first:
+      213: 7179445265481927280
+    second: Neon Sci-Fi HUD Banner Frame_82
+  - first:
+      213: -8265341248708400438
+    second: Neon Sci-Fi HUD Banner Frame_83
+  - first:
+      213: -5992702528370947249
+    second: Neon Sci-Fi HUD Banner Frame_84
+  - first:
+      213: 4308774204507415376
+    second: Neon Sci-Fi HUD Banner Frame_85
+  - first:
+      213: -565229324248924225
+    second: Neon Sci-Fi HUD Banner Frame_86
+  - first:
+      213: 1478134005084953151
+    second: Neon Sci-Fi HUD Banner Frame_87
+  - first:
+      213: 4968641703325447069
+    second: Neon Sci-Fi HUD Banner Frame_88
+  - first:
+      213: -3235278046450471619
+    second: Neon Sci-Fi HUD Banner Frame_89
+  - first:
+      213: -2909020744467635617
+    second: Neon Sci-Fi HUD Banner Frame_90
+  - first:
+      213: -3561569126163045307
+    second: Neon Sci-Fi HUD Banner Frame_91
+  - first:
+      213: -8113146480158202021
+    second: Neon Sci-Fi HUD Banner Frame_92
+  - first:
+      213: -1259738396248081068
+    second: Neon Sci-Fi HUD Banner Frame_93
+  - first:
+      213: -2965338285426555902
+    second: Neon Sci-Fi HUD Banner Frame_94
+  - first:
+      213: -2652578633003078863
+    second: Neon Sci-Fi HUD Banner Frame_95
+  - first:
+      213: -4669620376061550574
+    second: Neon Sci-Fi HUD Banner Frame_96
+  - first:
+      213: -3647434203455129473
+    second: Neon Sci-Fi HUD Banner Frame_97
+  - first:
+      213: 2061839575913031895
+    second: Neon Sci-Fi HUD Banner Frame_98
+  - first:
+      213: 4356523756203610050
+    second: Neon Sci-Fi HUD Banner Frame_99
+  - first:
+      213: 7548264297793020599
+    second: Neon Sci-Fi HUD Banner Frame_100
+  - first:
+      213: 6586033053316392939
+    second: Neon Sci-Fi HUD Banner Frame_101
+  - first:
+      213: 5585045039718681802
+    second: Neon Sci-Fi HUD Banner Frame_102
+  - first:
+      213: 7118708524122633384
+    second: Neon Sci-Fi HUD Banner Frame_103
+  - first:
+      213: -6691263605205475712
+    second: Neon Sci-Fi HUD Banner Frame_104
+  - first:
+      213: 2658915883200163010
+    second: Neon Sci-Fi HUD Banner Frame_105
+  - first:
+      213: 8432392057898039444
+    second: Neon Sci-Fi HUD Banner Frame_106
+  - first:
+      213: 6370778655247626667
+    second: Neon Sci-Fi HUD Banner Frame_107
+  - first:
+      213: 7466697713665360518
+    second: Neon Sci-Fi HUD Banner Frame_108
+  - first:
+      213: -4838815950016173328
+    second: Neon Sci-Fi HUD Banner Frame_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_0
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 615
+        width: 100
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec2b4815609b4fe0800000000000000
+      internalID: -1203709711517799196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_1
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 694
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1916c67821d4b2c10800000000000000
+      internalID: 2029800799037317521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_2
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 694
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a44ce3e9f22c8f0800000000000000
+      internalID: -521802250117166580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_3
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 661
+        width: 70
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ca0665e7ef36370800000000000000
+      internalID: 8314769155624578128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_4
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 647
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bad5dec08bc39a0800000000000000
+      internalID: -6251919817035633882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_5
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 684
+        width: 328
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f6c01cc0ecf77e0800000000000000
+      internalID: -1765465974732198088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_6
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 678
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8590889285c0c4ca0800000000000000
+      internalID: -6031432228162500264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_7
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 684
+        width: 68
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c24340237cea3900800000000000000
+      internalID: 665103874197242566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2141
+        height: 682
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee68c6e13b995bd20800000000000000
+      internalID: 3293707697080010478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_9
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 599
+        width: 17
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3fe5dfb450c7b30800000000000000
+      internalID: 4286306769281414072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_10
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 659
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274921ec036f0f000800000000000000
+      internalID: 67824683886744690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_11
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 659
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa9fa7207d785fe0800000000000000
+      internalID: -1200071380038608216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_12
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 660
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40bc1bc05b88d4f0800000000000000
+      internalID: -803739354364334004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_13
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 642
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efa488898785e300800000000000000
+      internalID: 280779576551190501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_14
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 646
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d427638e822f1e0800000000000000
+      internalID: -2165623493000802926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_15
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 645
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a72b544efed124d0800000000000000
+      internalID: -3161000279787493468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_16
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 611
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a6cae1cd8a1d7e0800000000000000
+      internalID: -1742425917454783952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_17
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 608
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72e503a8c6ff11c0800000000000000
+      internalID: -4530631358522465665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_18
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 627
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15776f81305286590800000000000000
+      internalID: -7680848469246445743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_19
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 619
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d4ec641dbd885a0800000000000000
+      internalID: -6518718768736219897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_20
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 615
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fce05f2f3c062760800000000000000
+      internalID: 7432641700537887984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_21
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 597
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8c581455f09cd00800000000000000
+      internalID: 993342051657828585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_22
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 614
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0897ce232be77ce40800000000000000
+      internalID: 5676645159147436416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_23
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 607
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9a40b4ee294c640800000000000000
+      internalID: 5099362230248712660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_24
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 595
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0923d26a31015f2a0800000000000000
+      internalID: -6704434793692712304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_25
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 587
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31df7c68e5442b650800000000000000
+      internalID: 6247130805895167251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_26
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 587
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07a06e813a4e5ee0800000000000000
+      internalID: -1270496468169349365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_27
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 589
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d335e53655bcad60800000000000000
+      internalID: 7902890828004406233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_28
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 573
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490c4e1e5e758d090800000000000000
+      internalID: -8009555292429434732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_29
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 142
+        width: 80
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7b5a6dc59583cb0800000000000000
+      internalID: -4884055540610254891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_30
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 158
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e69e94e247990b0800000000000000
+      internalID: -5721414109440151959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_31
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 160
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95dad9f63ec8a5890800000000000000
+      internalID: -7468502123582476967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_32
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 160
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4987cb6d825eb3ad0800000000000000
+      internalID: -2721329586251204460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_33
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eafc47923ae38400800000000000000
+      internalID: 325361101108476646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_34
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 152
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e5361b2dc360640800000000000000
+      internalID: 5045787308132097562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_35
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 134
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602a04f8ad7d13af0800000000000000
+      internalID: -418315956662525434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_36
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 138
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19988c303762c8b0800000000000000
+      internalID: -5133427168377267938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_37
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 110
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4613ee8b751dab0f0800000000000000
+      internalID: -1100336984243687068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_38
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 152
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f3a2b5742beba00800000000000000
+      internalID: 774252205496221469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_39
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 104
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f33cc7a766dbb00800000000000000
+      internalID: 845944981280734993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_40
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 141
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88e36888b63d3610800000000000000
+      internalID: 1602497208603895947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_41
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 142
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1c9e0b4de0af250800000000000000
+      internalID: 5979107761951719862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_42
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 144
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005f12caa6c718480800000000000000
+      internalID: -8898694591111105280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_43
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c226814c716715700800000000000000
+      internalID: 527332475825316396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_44
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 152
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147ea9a40a72587f0800000000000000
+      internalID: -611038605038917823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_45
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 152
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b33a32629787760800000000000000
+      internalID: 7455842387825474417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_46
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 150
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c285d3943ed46d8a0800000000000000
+      internalID: -6280746991739906004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_47
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 146
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e0e2d648912c070800000000000000
+      internalID: 8125084734287908489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_48
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 149
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69527a696b72fc0b0800000000000000
+      internalID: -5706298537690061418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_49
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 136
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c65381f17d1d6fb0800000000000000
+      internalID: -4653030464783427896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_50
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 134
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3e96d0efe143ab0800000000000000
+      internalID: -5029360807370431494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_51
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 144
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfa12dda95643810800000000000000
+      internalID: 1744130671508565977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_52
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 90
+        width: 52
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95387640e9485a930800000000000000
+      internalID: 4153872045532742489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_53
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 114
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f202479c62aee4c20800000000000000
+      internalID: 3192746638161748015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_54
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 120
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108c5915bf25acbd0800000000000000
+      internalID: -2609181794748741631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_55
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 111
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066ef9cb1cd1d2510800000000000000
+      internalID: 1525908566678955616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_56
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 128
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cc4e2da8d6c9c90800000000000000
+      internalID: -7161728864414806951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_57
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 112
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47b75e69ce580890800000000000000
+      internalID: -7491633760898140338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_58
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 117
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e9e12e0044ab760800000000000000
+      internalID: 7474361302159105619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_59
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 128
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0dfae013cd058c0800000000000000
+      internalID: -4012465164729200471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_60
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 106
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324a1e9335d3628f0800000000000000
+      internalID: -565697275525749725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_61
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 115
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d010f48bfffffbb90800000000000000
+      internalID: -7223773803505057523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_62
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 117
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326eea9c5cbc42ea0800000000000000
+      internalID: -5898365561595828701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_63
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 94
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1d2ab6049b69b40800000000000000
+      internalID: 5446744485686071717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_64
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 84
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d444c71c722cce1e0800000000000000
+      internalID: -2167143844666391475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_65
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 96
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5557a145b7230e560800000000000000
+      internalID: 7340922897887294805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_66
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 82
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf714f893b7ed5b50800000000000000
+      internalID: 6583672988836829179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_67
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 79
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef43943eeec486d0800000000000000
+      internalID: -2989036730187558935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_68
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 63
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7064a59bbe7ce40800000000000000
+      internalID: 5676765036639815600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_69
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 69
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556b3b96d96fd2810800000000000000
+      internalID: 1742319786805933653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_70
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 69
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409f7ba7ed6b42ac0800000000000000
+      internalID: -3880775912228652796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_71
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 78
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb9f2dd085f1a3d0800000000000000
+      internalID: -3197004326640837690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_72
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abefffbaac8c550d0800000000000000
+      internalID: -3434618368005505350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_73
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 65
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3cb3b8ec8222e920800000000000000
+      internalID: 3018012688886512703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_74
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 68
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c964fde04983e40800000000000000
+      internalID: 5636417725250575412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_75
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 64
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29b988cc9ea27b10800000000000000
+      internalID: 1977835174771669292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_76
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 65
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d57faae2880e5790800000000000000
+      internalID: -7539579367795493421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_77
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 63
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527f2bbc4eeb5fcd0800000000000000
+      internalID: -2524902126191970523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_78
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 59
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b07b32ecbce93ea0800000000000000
+      internalID: -5892418341444030282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_79
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 68
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e259ba066ce5aa60800000000000000
+      internalID: 7684808262188356329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_80
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 65
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff930e8e06e243830800000000000000
+      internalID: 4049912958671665663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_81
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237479052d8931010800000000000000
+      internalID: 1158437558226994994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_82
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 19
+        width: 99
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a096d3e6382a360800000000000000
+      internalID: 7179445265481927280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_83
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 47
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca2a5b0deb9b4d80800000000000000
+      internalID: -8265341248708400438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_84
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 71
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b4dd71dc4a5dca0800000000000000
+      internalID: -5992702528370947249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_85
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 63
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053e7056f47dbcb30800000000000000
+      internalID: 4308774204507415376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_86
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 29
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf328f9ce6e728f0800000000000000
+      internalID: -565229324248924225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_87
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 17
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a938fcb03638410800000000000000
+      internalID: 1478134005084953151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_88
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 51
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93b7eedd4924f440800000000000000
+      internalID: 4968641703325447069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_89
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 49
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d23bb02cbf913d0800000000000000
+      internalID: -3235278046450471619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_90
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52a3c9ab0511a7d0800000000000000
+      internalID: -2909020744467635617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_91
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 31
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544ad00ffb3c29ec0800000000000000
+      internalID: -3561569126163045307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_92
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 25
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57a577f240586f80800000000000000
+      internalID: -8113146480158202021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_93
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 38
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d76bd5a92848ee0800000000000000
+      internalID: -1259738396248081068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_94
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 37
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204c84a5a8009d6d0800000000000000
+      internalID: -2965338285426555902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_95
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 33
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b6f0989c5203bd0800000000000000
+      internalID: -2652578633003078863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_96
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 43
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210ece8320d223fb0800000000000000
+      internalID: -4669620376061550574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_97
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 31
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f787279bae5b16dc0800000000000000
+      internalID: -3647434203455129473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_98
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 33
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d863229b202d9c10800000000000000
+      internalID: 2061839575913031895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_99
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 31
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf0110464b757c30800000000000000
+      internalID: 4356523756203610050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_100
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b267bce262d0c860800000000000000
+      internalID: 7548264297793020599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_101
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7a7edea2a466b50800000000000000
+      internalID: 6586033053316392939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_102
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 35
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc4dfe6fd0128d40800000000000000
+      internalID: 5585045039718681802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_103
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4ffd7afabbac260800000000000000
+      internalID: 7118708524122633384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_104
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 15
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e5a31f33bd323a0800000000000000
+      internalID: -6691263605205475712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_105
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 15
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc2ac188ed56e420800000000000000
+      internalID: 2658915883200163010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_106
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 25
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49876d166efd50570800000000000000
+      internalID: 8432392057898039444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_107
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 15
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1fca0ee6d896850800000000000000
+      internalID: 6370778655247626667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_108
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682ce34a20a0f9760800000000000000
+      internalID: 7466697713665360518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon Sci-Fi HUD Banner Frame_109
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 7
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0faaac5d78219dcb0800000000000000
+      internalID: -4838815950016173328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon Sci-Fi HUD Banner Frame_0: -1203709711517799196
+      Neon Sci-Fi HUD Banner Frame_1: 2029800799037317521
+      Neon Sci-Fi HUD Banner Frame_10: 67824683886744690
+      Neon Sci-Fi HUD Banner Frame_100: 7548264297793020599
+      Neon Sci-Fi HUD Banner Frame_101: 6586033053316392939
+      Neon Sci-Fi HUD Banner Frame_102: 5585045039718681802
+      Neon Sci-Fi HUD Banner Frame_103: 7118708524122633384
+      Neon Sci-Fi HUD Banner Frame_104: -6691263605205475712
+      Neon Sci-Fi HUD Banner Frame_105: 2658915883200163010
+      Neon Sci-Fi HUD Banner Frame_106: 8432392057898039444
+      Neon Sci-Fi HUD Banner Frame_107: 6370778655247626667
+      Neon Sci-Fi HUD Banner Frame_108: 7466697713665360518
+      Neon Sci-Fi HUD Banner Frame_109: -4838815950016173328
+      Neon Sci-Fi HUD Banner Frame_11: -1200071380038608216
+      Neon Sci-Fi HUD Banner Frame_12: -803739354364334004
+      Neon Sci-Fi HUD Banner Frame_13: 280779576551190501
+      Neon Sci-Fi HUD Banner Frame_14: -2165623493000802926
+      Neon Sci-Fi HUD Banner Frame_15: -3161000279787493468
+      Neon Sci-Fi HUD Banner Frame_16: -1742425917454783952
+      Neon Sci-Fi HUD Banner Frame_17: -4530631358522465665
+      Neon Sci-Fi HUD Banner Frame_18: -7680848469246445743
+      Neon Sci-Fi HUD Banner Frame_19: -6518718768736219897
+      Neon Sci-Fi HUD Banner Frame_2: -521802250117166580
+      Neon Sci-Fi HUD Banner Frame_20: 7432641700537887984
+      Neon Sci-Fi HUD Banner Frame_21: 993342051657828585
+      Neon Sci-Fi HUD Banner Frame_22: 5676645159147436416
+      Neon Sci-Fi HUD Banner Frame_23: 5099362230248712660
+      Neon Sci-Fi HUD Banner Frame_24: -6704434793692712304
+      Neon Sci-Fi HUD Banner Frame_25: 6247130805895167251
+      Neon Sci-Fi HUD Banner Frame_26: -1270496468169349365
+      Neon Sci-Fi HUD Banner Frame_27: 7902890828004406233
+      Neon Sci-Fi HUD Banner Frame_28: -8009555292429434732
+      Neon Sci-Fi HUD Banner Frame_29: -4884055540610254891
+      Neon Sci-Fi HUD Banner Frame_3: 8314769155624578128
+      Neon Sci-Fi HUD Banner Frame_30: -5721414109440151959
+      Neon Sci-Fi HUD Banner Frame_31: -7468502123582476967
+      Neon Sci-Fi HUD Banner Frame_32: -2721329586251204460
+      Neon Sci-Fi HUD Banner Frame_33: 325361101108476646
+      Neon Sci-Fi HUD Banner Frame_34: 5045787308132097562
+      Neon Sci-Fi HUD Banner Frame_35: -418315956662525434
+      Neon Sci-Fi HUD Banner Frame_36: -5133427168377267938
+      Neon Sci-Fi HUD Banner Frame_37: -1100336984243687068
+      Neon Sci-Fi HUD Banner Frame_38: 774252205496221469
+      Neon Sci-Fi HUD Banner Frame_39: 845944981280734993
+      Neon Sci-Fi HUD Banner Frame_4: -6251919817035633882
+      Neon Sci-Fi HUD Banner Frame_40: 1602497208603895947
+      Neon Sci-Fi HUD Banner Frame_41: 5979107761951719862
+      Neon Sci-Fi HUD Banner Frame_42: -8898694591111105280
+      Neon Sci-Fi HUD Banner Frame_43: 527332475825316396
+      Neon Sci-Fi HUD Banner Frame_44: -611038605038917823
+      Neon Sci-Fi HUD Banner Frame_45: 7455842387825474417
+      Neon Sci-Fi HUD Banner Frame_46: -6280746991739906004
+      Neon Sci-Fi HUD Banner Frame_47: 8125084734287908489
+      Neon Sci-Fi HUD Banner Frame_48: -5706298537690061418
+      Neon Sci-Fi HUD Banner Frame_49: -4653030464783427896
+      Neon Sci-Fi HUD Banner Frame_5: -1765465974732198088
+      Neon Sci-Fi HUD Banner Frame_50: -5029360807370431494
+      Neon Sci-Fi HUD Banner Frame_51: 1744130671508565977
+      Neon Sci-Fi HUD Banner Frame_52: 4153872045532742489
+      Neon Sci-Fi HUD Banner Frame_53: 3192746638161748015
+      Neon Sci-Fi HUD Banner Frame_54: -2609181794748741631
+      Neon Sci-Fi HUD Banner Frame_55: 1525908566678955616
+      Neon Sci-Fi HUD Banner Frame_56: -7161728864414806951
+      Neon Sci-Fi HUD Banner Frame_57: -7491633760898140338
+      Neon Sci-Fi HUD Banner Frame_58: 7474361302159105619
+      Neon Sci-Fi HUD Banner Frame_59: -4012465164729200471
+      Neon Sci-Fi HUD Banner Frame_6: -6031432228162500264
+      Neon Sci-Fi HUD Banner Frame_60: -565697275525749725
+      Neon Sci-Fi HUD Banner Frame_61: -7223773803505057523
+      Neon Sci-Fi HUD Banner Frame_62: -5898365561595828701
+      Neon Sci-Fi HUD Banner Frame_63: 5446744485686071717
+      Neon Sci-Fi HUD Banner Frame_64: -2167143844666391475
+      Neon Sci-Fi HUD Banner Frame_65: 7340922897887294805
+      Neon Sci-Fi HUD Banner Frame_66: 6583672988836829179
+      Neon Sci-Fi HUD Banner Frame_67: -2989036730187558935
+      Neon Sci-Fi HUD Banner Frame_68: 5676765036639815600
+      Neon Sci-Fi HUD Banner Frame_69: 1742319786805933653
+      Neon Sci-Fi HUD Banner Frame_7: 665103874197242566
+      Neon Sci-Fi HUD Banner Frame_70: -3880775912228652796
+      Neon Sci-Fi HUD Banner Frame_71: -3197004326640837690
+      Neon Sci-Fi HUD Banner Frame_72: -3434618368005505350
+      Neon Sci-Fi HUD Banner Frame_73: 3018012688886512703
+      Neon Sci-Fi HUD Banner Frame_74: 5636417725250575412
+      Neon Sci-Fi HUD Banner Frame_75: 1977835174771669292
+      Neon Sci-Fi HUD Banner Frame_76: -7539579367795493421
+      Neon Sci-Fi HUD Banner Frame_77: -2524902126191970523
+      Neon Sci-Fi HUD Banner Frame_78: -5892418341444030282
+      Neon Sci-Fi HUD Banner Frame_79: 7684808262188356329
+      Neon Sci-Fi HUD Banner Frame_8: 3293707697080010478
+      Neon Sci-Fi HUD Banner Frame_80: 4049912958671665663
+      Neon Sci-Fi HUD Banner Frame_81: 1158437558226994994
+      Neon Sci-Fi HUD Banner Frame_82: 7179445265481927280
+      Neon Sci-Fi HUD Banner Frame_83: -8265341248708400438
+      Neon Sci-Fi HUD Banner Frame_84: -5992702528370947249
+      Neon Sci-Fi HUD Banner Frame_85: 4308774204507415376
+      Neon Sci-Fi HUD Banner Frame_86: -565229324248924225
+      Neon Sci-Fi HUD Banner Frame_87: 1478134005084953151
+      Neon Sci-Fi HUD Banner Frame_88: 4968641703325447069
+      Neon Sci-Fi HUD Banner Frame_89: -3235278046450471619
+      Neon Sci-Fi HUD Banner Frame_9: 4286306769281414072
+      Neon Sci-Fi HUD Banner Frame_90: -2909020744467635617
+      Neon Sci-Fi HUD Banner Frame_91: -3561569126163045307
+      Neon Sci-Fi HUD Banner Frame_92: -8113146480158202021
+      Neon Sci-Fi HUD Banner Frame_93: -1259738396248081068
+      Neon Sci-Fi HUD Banner Frame_94: -2965338285426555902
+      Neon Sci-Fi HUD Banner Frame_95: -2652578633003078863
+      Neon Sci-Fi HUD Banner Frame_96: -4669620376061550574
+      Neon Sci-Fi HUD Banner Frame_97: -3647434203455129473
+      Neon Sci-Fi HUD Banner Frame_98: 2061839575913031895
+      Neon Sci-Fi HUD Banner Frame_99: 4356523756203610050
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -3,7 +3,6 @@ using UnityEngine.UI;
 
 public class SliderManager : MonoBehaviour
 {
-    //References the audio sliders in the Options menu
     public Slider musicSlider;
     public Slider masterSlider;
     public Slider sfxSlider;
@@ -18,12 +17,13 @@ public class SliderManager : MonoBehaviour
         LoadSliders();
     }
 
+    //Grabs and loads volume settings into sliders
     private void LoadSliders()
     {
         if (AudioManager.Instance == null)
             return;
 
-        //Loads the saved music volume into the slider
+        
         if (musicSlider != null)
         {
             musicSlider.SetValueWithoutNotify(
@@ -31,7 +31,7 @@ public class SliderManager : MonoBehaviour
             );
         }
 
-        //Loads the saved SFX volume into the slider
+       
         if (sfxSlider != null)
         {
             sfxSlider.SetValueWithoutNotify(
@@ -39,7 +39,7 @@ public class SliderManager : MonoBehaviour
             );
         }
 
-        //Loads the saved master volume into the slider
+        
         if (masterSlider != null)
         {
             masterSlider.SetValueWithoutNotify(
@@ -48,7 +48,7 @@ public class SliderManager : MonoBehaviour
         }
     }
 
-    //Called by the Music slider when its value changes
+   
     public void ChangeMusicVolume(float volume)
     {
         if (AudioManager.Instance != null)
@@ -57,7 +57,7 @@ public class SliderManager : MonoBehaviour
         }
     }
 
-    //Called by the SFX slider when its value changes
+    
     public void ChangeSFXVolume(float volume)
     {
         if (AudioManager.Instance != null)
@@ -66,7 +66,7 @@ public class SliderManager : MonoBehaviour
         }
     }
 
-    //Called by the Master slider when its value changes
+    
     public void ChangeMasterVolume(float volume)
     {
         if (AudioManager.Instance != null)

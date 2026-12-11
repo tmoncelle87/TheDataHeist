@@ -3,23 +3,17 @@ using UnityEngine;
 public class FloorSpawner : MonoBehaviour
 {
     public LevelManager levelManager;
-
     public GameObject floorPrefab;
     public GameObject endFloorPrefab;
+    public Transform lastSpawnedFloor;
 
     public int startingFloorAmount = 3;
-
     public float spawnHeightOffset = 1f;
     public float startXOffset = -10f;
     public float gapSize = 3f;
-
     public float maxSpawnX = 30f;
     public float endFloorMaxSpawnX = 7f;
-
     private float floorWidth;
-
-    public Transform lastSpawnedFloor;
-
     private bool endFloorSpawned = false;
 
     void Start()
