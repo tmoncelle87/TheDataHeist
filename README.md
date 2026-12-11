@@ -20,7 +20,7 @@ Players can also select different characters with unique abilities and purchase 
 - Adjustable audio and graphics settings
 - Character animations and ability sprites
 - Background music and sound effects
-- 
+ 
 ## In Game Screenshots
 <img width="1030" height="565" alt="image" src="https://github.com/user-attachments/assets/cc094d5c-af21-4365-99d2-e8349ad8371d" />
 <br><br>
