@@ -74,7 +74,7 @@ This project allowed me to gain more experience with Unity, object-oriented prog
 ## Project Documentation
 
 - [Game Design Document](https://mnscu-my.sharepoint.com/:p:/g/personal/hm2955zq_go_minnstate_edu/IQAtvSYvDEzuQaF0un2wxxgqAWJ_Rb_wfJqFvracJhf1rEs?e=iGKRzl)
-- Technical Presentation Video (Coming Soon)
+- [Technical Presentation Video](https://www.youtube.com/watch?v=vwNVvcKKlE8)
 
 ## Asset Acknowledgments
 
