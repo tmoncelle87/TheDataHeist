@@ -53,7 +53,7 @@ Controls can be customized through the options menu, excluding the pause key.
 1. Navigate to the Releases section of this GitHub repository.
 2. Download the latest Windows build of The Data Heist.
 3. Extract the downloaded ZIP file.
-4. Open The Data Heist.exe to start playing.
+4. Open The My project.exe to start playing.
 
 Unity is not required to play the game.
 
