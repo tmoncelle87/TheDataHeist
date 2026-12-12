@@ -4,7 +4,10 @@ public class ObstacleSpawner : MonoBehaviour
 {
     public LevelManager levelManager;
     public FloorSpawner floorSpawner;
-
+    public GameObject droneObstaclePrefab;
+    public float droneObstacleYOffset = 2f;
+    public int droneStartLevel = 3;
+    public float droneSpawnChance = 0.25f;
     public GameObject jumpObstaclePrefab;
     public GameObject slideObstaclePrefab;
 
@@ -53,19 +56,29 @@ public class ObstacleSpawner : MonoBehaviour
 
     void TrySpawnObstacle(Transform floor)
     {
-        //Random chance for this floor to get an obstacle
+        //Random chance for this floor to get an obstacle.
         if (Random.value > spawnChance)
             return;
 
         float randomX = Random.Range(minXOffset, maxXOffset);
 
-        //Randomly chooses jump or slide obstacle
+        //Drones can only spawn starting at level 3.
+        bool spawnDroneObstacle =
+            LevelTracker.CurrentLevel >= droneStartLevel &&
+            droneObstaclePrefab != null &&
+            Random.value < droneSpawnChance;
+
         bool spawnJumpObstacle = Random.value < 0.5f;
 
         GameObject obstacleToSpawn;
         float yOffset;
 
-        if (spawnJumpObstacle)
+        if (spawnDroneObstacle)
+        {
+            obstacleToSpawn = droneObstaclePrefab;
+            yOffset = droneObstacleYOffset;
+        }
+        else if (spawnJumpObstacle)
         {
             obstacleToSpawn = jumpObstaclePrefab;
             yOffset = jumpObstacleYOffset;

@@ -1415,8 +1415,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 61.6}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 0, y: 71.4}
+  m_SizeDelta: {x: 190, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &201891369
 MonoBehaviour:
@@ -2203,9 +2203,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   levelManager: {fileID: 1761824942}
   floorSpawner: {fileID: 1097763149}
+  droneObstaclePrefab: {fileID: 5656933568627515275, guid: 05fd33828c619e44e99fcf2b5cd9a630, type: 3}
+  droneObstacleYOffset: 2
+  droneStartLevel: 3
+  droneSpawnChance: 0.25
   jumpObstaclePrefab: {fileID: 4111442323304987517, guid: 2a292418fc9948845b6e12f025bea31b, type: 3}
   slideObstaclePrefab: {fileID: 8230001651112812675, guid: f1855933f7b953340a904554108819db, type: 3}
   spawnChance: 0.5
+  spawnChanceIncrease: 0.1
   minXOffset: -2
   maxXOffset: 2
   jumpObstacleYOffset: 0.5
@@ -2605,8 +2610,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -239.2}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 0, y: -267.2}
+  m_SizeDelta: {x: 190, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &545993949
 MonoBehaviour:
@@ -4245,13 +4250,13 @@ MonoBehaviour:
   levelManager: {fileID: 1761824942}
   floorPrefab: {fileID: 4759779495005300666, guid: e217595a96197f5499779de84f1f2faf, type: 3}
   endFloorPrefab: {fileID: 7487793177444626271, guid: ed7744a18559abd45864fdcc8759b7dd, type: 3}
+  lastSpawnedFloor: {fileID: 0}
   startingFloorAmount: 3
   spawnHeightOffset: 0.5
   startXOffset: -10
   gapSize: 3
   maxSpawnX: 25
   endFloorMaxSpawnX: 15
-  lastSpawnedFloor: {fileID: 0}
 --- !u!4 &1097763150
 Transform:
   m_ObjectHideFlags: 0
@@ -4876,8 +4881,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 119, y: -255.3}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 119, y: -302}
+  m_SizeDelta: {x: 190, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1177539952
 MonoBehaviour:
@@ -6851,8 +6856,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 119, y: -126.9}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 119, y: -157.7}
+  m_SizeDelta: {x: 190, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1378942580
 MonoBehaviour:
@@ -8553,6 +8558,7 @@ MonoBehaviour:
   playerSpawner: {fileID: 111406009}
   selectedPotion: 0
   gameLevelUI: {fileID: 2098170528}
+  dataShardImages: []
   gameOverUI: {fileID: 1560679659}
   potionSelectionUI: {fileID: 587526126}
   gameLevelCompleteUI: {fileID: 895548290}
@@ -8561,8 +8567,8 @@ MonoBehaviour:
   playerStateMachine: {fileID: 0}
   distanceTraveled: 0
   obstacleStartDistance: 0
-  levelEndDistance: 1250
-  distanceSpeed: 15
+  levelEndDistance: 400
+  distanceSpeed: 10
 --- !u!4 &1761824943
 Transform:
   m_ObjectHideFlags: 0
@@ -8752,8 +8758,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -87.9}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 0, y: -95.3}
+  m_SizeDelta: {x: 190, y: 40}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1843200427
 MonoBehaviour:
